@@ -1,0 +1,26 @@
+{
+  "site": {
+    "name": "My Website",
+    "description": "Built with WPEP"
+  },
+  "wordpress": {
+    "profile": ""
+  },
+  "pages": {
+    "index.html": { "title": "Home", "slug": "home", "template": "elementor_header_footer" },
+    "about.html": { "title": "About Us", "slug": "about", "template": "elementor_header_footer" },
+    "contact.html": { "title": "Contact", "slug": "contact", "template": "elementor_header_footer" }
+  },
+  "menu": {
+    "name": "Main Menu",
+    "items": [
+      { "title": "Home", "page": "index.html" },
+      { "title": "About", "page": "about.html" },
+      { "title": "Contact", "page": "contact.html" }
+    ]
+  },
+  "settings": {
+    "defaultStatus": "draft",
+    "pageTemplate": "elementor_header_footer"
+  }
+}

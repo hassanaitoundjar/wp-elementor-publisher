@@ -1,0 +1,44 @@
+{
+  "name": "wp-elementor-publisher",
+  "version": "1.0.0",
+  "description": "Build websites locally with HTML/CSS, publish to WordPress as Elementor pages",
+  "type": "module",
+  "bin": {
+    "wpep": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest watch"
+  },
+  "keywords": [
+    "wordpress",
+    "elementor",
+    "cli",
+    "publisher",
+    "html-to-elementor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "chalk": "^5.3.0",
+    "cheerio": "^1.0.0",
+    "commander": "^12.1.0",
+    "connect-livereload": "^0.6.1",
+    "css-tree": "^3.0.0",
+    "express": "^4.21.0",
+    "inquirer": "^12.0.0",
+    "livereload": "^0.9.3",
+    "nanoid": "^5.0.0",
+    "ora": "^8.1.0"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

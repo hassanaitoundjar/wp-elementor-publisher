@@ -1,0 +1,322 @@
+[
+  {
+    "id": "a4wfycl",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "boxed",
+      "background_background": "classic",
+      "background_color": "#fcfcfd"
+    },
+    "elements": [
+      {
+        "id": "at4fosn",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "boxed",
+          "padding": {
+            "unit": "px",
+            "isLinked": false,
+            "top": "0",
+            "right": "20",
+            "bottom": "0",
+            "left": "20"
+          },
+          "margin": {
+            "unit": "px",
+            "isLinked": false,
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0"
+          },
+          "boxed_width": {
+            "size": "1400",
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "aftxll8",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<div class=\"logo-icon\">\n          <svg width=\"40\" height=\"32\" viewBox=\"0 0 50 40\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n            <path d=\"M15 5 L35 15 L25 25\" stroke=\"#3b82f6\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></path>\n            <path d=\"M15 15 L15 35 L35 25 L25 15\" stroke=\"#1a202c\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></path>\n          </svg>\n        </div>\n        <div class=\"logo-text\">\n          <span class=\"logo-title\">IPTVV</span>\n          <span class=\"logo-subtitle\">CANADA</span>\n        </div>"
+            },
+            "elements": []
+          },
+          {
+            "id": "aeo4zv0",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+              "flex_direction": "column",
+              "content_width": "boxed"
+            },
+            "elements": [
+              {
+                "id": "ab2ahdf",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<ul>\n<li><a href=\"#\" class=\"active\">Home</a></li>\n<li><a href=\"#\">Pricing</a></li>\n<li><a href=\"#\">Installation Guide</a></li>\n<li><a href=\"#\">Reseller</a></li>\n<li><a href=\"#\">Blog</a></li>\n<li><a href=\"#\">DMCA Notice</a></li>\n<li><a href=\"#\">Contact Us</a></li>\n<li><a href=\"#\">My Account</a></li>\n</ul>",
+                  "_margin": {
+                    "unit": "px",
+                    "isLinked": false,
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0"
+                  },
+                  "_padding": {
+                    "unit": "px",
+                    "isLinked": false,
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0"
+                  }
+                },
+                "elements": []
+              }
+            ]
+          },
+          {
+            "id": "acz9krc",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<a href=\"#\" class=\"btn-primary\">Get Free Trial</a>"
+            },
+            "elements": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "abuutup",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "boxed",
+      "background_background": "classic",
+      "background_color": "#1a1a2e",
+      "padding": {
+        "unit": "px",
+        "isLinked": false,
+        "top": "80",
+        "right": "0",
+        "bottom": "80",
+        "left": "0"
+      },
+      "flex_align_items": "center"
+    },
+    "elements": [
+      {
+        "id": "al2v5t4",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "boxed",
+          "padding": {
+            "unit": "px",
+            "isLinked": false,
+            "top": "0",
+            "right": "20",
+            "bottom": "0",
+            "left": "20"
+          },
+          "margin": {
+            "unit": "px",
+            "isLinked": false,
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0"
+          },
+          "boxed_width": {
+            "size": "1200",
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "anfyhz7",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Contact Us",
+              "header_size": "h1",
+              "typography_typography": "custom",
+              "typography_font_size": {
+                "size": "42",
+                "unit": "px"
+              },
+              "typography_font_weight": "700",
+              "_margin": {
+                "unit": "px",
+                "isLinked": false,
+                "bottom": "16"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "a1k4rsb",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "We'd love to hear from you.",
+              "text_color": "#cccccc",
+              "typography_typography": "custom",
+              "typography_font_size": {
+                "size": "18",
+                "unit": "px"
+              }
+            },
+            "elements": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aryu9eb",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "boxed",
+      "padding": {
+        "unit": "px",
+        "isLinked": false,
+        "top": "60",
+        "right": "0",
+        "bottom": "60",
+        "left": "0"
+      }
+    },
+    "elements": [
+      {
+        "id": "ad3lmo6",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "boxed",
+          "padding": {
+            "unit": "px",
+            "isLinked": false,
+            "top": "0",
+            "right": "20",
+            "bottom": "0",
+            "left": "20"
+          },
+          "margin": {
+            "unit": "px",
+            "isLinked": false,
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0"
+          },
+          "boxed_width": {
+            "size": "1200",
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "a9js4ob",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Get In Touch",
+              "header_size": "h2",
+              "title_color": "#1a1a2e",
+              "typography_typography": "custom",
+              "typography_font_size": {
+                "size": "30",
+                "unit": "px"
+              },
+              "_margin": {
+                "unit": "px",
+                "isLinked": false,
+                "bottom": "20"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "ayi785l",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "Have questions? Fill out the form below or reach out directly at <a href=\"mailto:hello@example.com\">hello@example.com</a>.",
+              "text_color": "#555555",
+              "_margin": {
+                "unit": "px",
+                "isLinked": false,
+                "bottom": "16"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "atot9bd",
+            "elType": "container",
+            "isInner": false,
+            "settings": {
+              "flex_direction": "column",
+              "content_width": "boxed"
+            },
+            "elements": [
+              {
+                "id": "a66dkgo",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Our Office",
+                  "header_size": "h3",
+                  "title_color": "#1a1a2e",
+                  "typography_typography": "custom",
+                  "typography_font_size": {
+                    "size": "24",
+                    "unit": "px"
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "isLinked": false,
+                    "bottom": "12"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "adftki4",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "123 Web Street<br>Internet City, WP 12345",
+                  "text_color": "#555555",
+                  "_margin": {
+                    "unit": "px",
+                    "isLinked": false,
+                    "bottom": "16"
+                  }
+                },
+                "elements": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

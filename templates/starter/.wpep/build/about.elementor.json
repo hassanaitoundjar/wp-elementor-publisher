@@ -1,0 +1,241 @@
+[
+  {
+    "id": "ar3t8nl",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "boxed",
+      "background_background": "classic",
+      "background_color": "#1a1a2e",
+      "padding": {
+        "unit": "px",
+        "isLinked": false,
+        "top": "80",
+        "right": "0",
+        "bottom": "80",
+        "left": "0"
+      },
+      "flex_align_items": "center"
+    },
+    "elements": [
+      {
+        "id": "aqtoulj",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "boxed",
+          "padding": {
+            "unit": "px",
+            "isLinked": false,
+            "top": "0",
+            "right": "20",
+            "bottom": "0",
+            "left": "20"
+          },
+          "margin": {
+            "unit": "px",
+            "isLinked": false,
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0"
+          },
+          "boxed_width": {
+            "size": "1200",
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "a9m37d9",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "About Us",
+              "header_size": "h1",
+              "typography_typography": "custom",
+              "typography_font_size": {
+                "size": "42",
+                "unit": "px"
+              },
+              "typography_font_weight": "700",
+              "_margin": {
+                "unit": "px",
+                "isLinked": false,
+                "bottom": "16"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "a7st9ex",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "Learn more about our mission and what we do.",
+              "text_color": "#cccccc",
+              "typography_typography": "custom",
+              "typography_font_size": {
+                "size": "18",
+                "unit": "px"
+              }
+            },
+            "elements": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a3q0hdb",
+    "elType": "container",
+    "isInner": false,
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "boxed",
+      "padding": {
+        "unit": "px",
+        "isLinked": false,
+        "top": "60",
+        "right": "0",
+        "bottom": "60",
+        "left": "0"
+      }
+    },
+    "elements": [
+      {
+        "id": "akl6sn4",
+        "elType": "container",
+        "isInner": false,
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "boxed",
+          "padding": {
+            "unit": "px",
+            "isLinked": false,
+            "top": "0",
+            "right": "20",
+            "bottom": "0",
+            "left": "20"
+          },
+          "margin": {
+            "unit": "px",
+            "isLinked": false,
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0"
+          },
+          "boxed_width": {
+            "size": "1200",
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "af3hxao",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Our Story",
+              "header_size": "h2",
+              "title_color": "#1a1a2e",
+              "typography_typography": "custom",
+              "typography_font_size": {
+                "size": "30",
+                "unit": "px"
+              },
+              "_margin": {
+                "unit": "px",
+                "isLinked": false,
+                "bottom": "20"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "aacwf9t",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "We started with a simple idea: <strong>make web publishing easier for developers</strong>. Write your HTML and CSS in the tools you already love, then publish with a single command.",
+              "text_color": "#555555",
+              "_margin": {
+                "unit": "px",
+                "isLinked": false,
+                "bottom": "16"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "aav1z21",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "Our team is passionate about bridging the gap between developer workflows and WordPress's visual editing experience.",
+              "text_color": "#555555",
+              "_margin": {
+                "unit": "px",
+                "isLinked": false,
+                "bottom": "16"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "aygvhua",
+            "elType": "widget",
+            "widgetType": "divider",
+            "settings": {
+              "style": "solid"
+            },
+            "elements": []
+          },
+          {
+            "id": "ab3g2um",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "What We Offer",
+              "header_size": "h2",
+              "title_color": "#1a1a2e",
+              "typography_typography": "custom",
+              "typography_font_size": {
+                "size": "30",
+                "unit": "px"
+              },
+              "_margin": {
+                "unit": "px",
+                "isLinked": false,
+                "bottom": "20"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "a6wo5hy",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<ul>\n<li>Local HTML/CSS development with hot reload</li>\n<li>Automatic conversion to Elementor format</li>\n<li>One-command publishing to WordPress</li>\n<li>Full image and media management</li>\n</ul>",
+              "_margin": {
+                "unit": "px",
+                "isLinked": false,
+                "bottom": "20"
+              },
+              "_padding": {
+                "unit": "px",
+                "isLinked": false,
+                "left": "24"
+              }
+            },
+            "elements": []
+          }
+        ]
+      }
+    ]
+  }
+]

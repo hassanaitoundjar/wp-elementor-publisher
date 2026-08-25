@@ -1,0 +1,8 @@
+.grid-container { display: grid; grid-template-columns: 1fr 1fr; }
+.animated { animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.positioned { position: absolute; top: 10px; left: 20px; }
+.transformed { transform: rotate(45deg); }
+.calc-width { width: calc(100% - 40px); }
+.var-color { color: var(--primary); }
+.filtered { filter: blur(5px); }

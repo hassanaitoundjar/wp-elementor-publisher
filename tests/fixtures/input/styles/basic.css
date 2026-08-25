@@ -1,0 +1,5 @@
+.hero { background-color: #1a1a2e; color: #ffffff; padding: 60px 20px; text-align: center; }
+.hero h1 { font-size: 48px; font-weight: 700; margin-bottom: 20px; }
+.hero p { font-size: 18px; color: #cccccc; }
+.btn { background-color: #e94560; color: #ffffff; padding: 14px 32px; border-radius: 6px; }
+.card { border: 1px solid #e0e0e0; border-radius: 8px; max-width: 400px; }
